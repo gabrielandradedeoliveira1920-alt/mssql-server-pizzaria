@@ -1,7 +1,6 @@
 # mssql-server-pizzaria
-IF DB_ID(N'pizzaria') IS NULL
-BEGIN
-    CREATE DATABASE pizzaria;
+
+CREATE DATABASE pizzaria;
 END;
 GO
 
